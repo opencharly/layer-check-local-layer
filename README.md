@@ -61,7 +61,7 @@ deployable member, not by a user box.
 
 - `charly.yml` — the `check-local-layer:` candy entity (a `service:` entry plus
   the plan; no `skill:` entity).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
